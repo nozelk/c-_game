@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/sounds">
+        <file>BackgroundMusic.mp3</file>
+        <file>SilencedShot.wav</file>
+        <file>EnemyDestroyed_1.wav</file>
+        <file>ItemCollected_1.mp3</file>
+    </qresource>
+    <qresource prefix="/images">
+        <file>Background_1.jpg</file>
+        <file>Background_1.gif</file>
+        <file>Bullet_1.png</file>
+        <file>Enemy_1.png</file>
+        <file>Item_1.png</file>
+        <file>Player_1.png</file>
+    </qresource>
+</RCC>
